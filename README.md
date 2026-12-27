@@ -1,27 +1,44 @@
-Falken's Maze | Fedor
+<h1 align="center">Falken's Maze</h1>
 
-Este proyecto es una aplicación de edición de laberintos llamada "Falken's Maze". Permite a los usuarios crear y editar laberintos personalizados.
+<p align="center">Editor visual de laberintos: elige un bloque, píntalo en la cuadrícula y guarda el resultado.</p>
 
-Descripción
+<p align="center">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="JavaFX" src="https://img.shields.io/badge/JavaFX-1B6AC6?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
+</p>
 
-El proyecto consiste en una aplicación que proporciona un lienzo en el que los usuarios pueden colocar bloques para construir laberintos. Los bloques pueden ser de diferentes tipos y se pueden organizar de acuerdo a las preferencias del usuario.
+<p align="center"><img src="docs/demo.gif" width="560" alt="Creación de un laberinto bloque a bloque"></p>
 
-Archivos en el Proyecto
+## Funciones
 
-Size.java: Define las dimensiones de los objetos, como el ancho y el alto.
-Block.java: Representa cada bloque en el laberinto.
-Maze.java: Administra los laberintos, permitiendo guardar y cargar en diferentes formatos como XML, JSON y binario.
-IBlockListener.java: Interfaz que define métodos para manejar eventos de clic y doble clic en un bloque.
+- Ocho tipos de bloque y una papelera para borrar.
+- Laberintos nuevos con el tamaño que elijas.
+- Guardar y abrir en XML, JSON o binario.
+- Tiempo y sonido asociados a cada laberinto.
 
-Funcionalidades
+> Para guardar, elige antes un archivo de sonido en **Options → Sound**.
 
-Crear Laberintos: Coloca bloques en el lienzo y construye un laberinto 
-Editar Laberintos: Añade, elimina o mueve bloques para cambiar tu laberinto.
-Guardar y Cargar Laberintos: Los laberintos pueden ser guardados en diferentes formatos como XML, JSON y binario, y posteriormente cargados para su uso.
-Interfaz Gráfica: La aplicación proporciona una interfaz fácil de usar.
+## Cómo ejecutarlo
 
-Instrucciones de Uso
+Necesitas JDK 16 o superior y Maven.
 
-Ejecuta la clase Main.java para iniciar la aplicación.
-Utiliza la interfaz gráfica de usuario para crear y editar laberintos según tus preferencias.
-Utiliza las opciones de menú para guardar y cargar laberintos en diferentes formatos.
+```bash
+git clone https://github.com/fedorlit/FalkenMaze_FLK.git
+cd FalkenMaze_FLK/falkensmaze/falkensmaze
+mvn clean javafx:run
+```
+
+## Estructura
+
+| Clase | Función |
+| --- | --- |
+| `Principal` | Ventana principal y menús |
+| `MazeCanvas` | Lienzo donde se dibuja el laberinto |
+| `BlocksPanel` | Paleta de bloques |
+| `Maze` | Modelo, con guardado y carga en XML, JSON y binario |
+| `DialogSize`, `DialogTime` | Diálogos de tamaño y tiempo |
+
+---
+
+Proyecto académico de JavaFX. Parte del código conserva el paquete original `pedro.ieslaencanta.com`.
